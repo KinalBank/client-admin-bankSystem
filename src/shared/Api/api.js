@@ -37,7 +37,7 @@ const attachAuthToken = (config, token) => {
 // ================= INSTANCIAS AXIOS =================
 const axiosAuth = axios.create({
     baseURL: import.meta.env.VITE_AUTH_URL,
-    timeout: 8000,
+    timeout: 60000,
     headers: {
         "Content-Type": "application/json",
     },
@@ -45,7 +45,7 @@ const axiosAuth = axios.create({
 
 const axiosAdmin = axios.create({
     baseURL: import.meta.env.VITE_ADMIN_URL, 
-    timeout: 8000,
+    timeout: 60000,
     headers: { 'Content-Type': 'application/json' },
 });
 
